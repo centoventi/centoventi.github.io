@@ -196,6 +196,10 @@
       outline-offset: 2px;
     }
 
+    .animations-disabled body::before {
+      animation: none;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       body::before {
         animation: none;
@@ -214,6 +218,7 @@
         </button>
         <div class="settings-menu" role="menu">
           <button type="button" role="menuitem" id="theme-toggle">Toggle light theme</button>
+          <button type="button" role="menuitem" id="animations-toggle">Disable animations</button>
         </div>
       </div>
     </div>
@@ -254,6 +259,7 @@
     const settings = document.querySelector('.settings');
     const settingsButton = document.querySelector('.settings-button');
     const themeToggle = document.querySelector('#theme-toggle');
+    const animationsToggle = document.querySelector('#animations-toggle');
 
     settingsButton.addEventListener('click', () => {
       const isOpen = settings.classList.toggle('open');
@@ -274,6 +280,19 @@
       settings.classList.remove('open');
       settingsButton.setAttribute('aria-expanded', 'false');
     });
+
+    animationsToggle.addEventListener('click', () => {
+      const animationsDisabled = document.documentElement.classList.toggle('animations-disabled');
+      animationsToggle.textContent = animationsDisabled ? 'Enable animations' : 'Disable animations';
+      localStorage.setItem('animationsDisabled', String(animationsDisabled));
+      settings.classList.remove('open');
+      settingsButton.setAttribute('aria-expanded', 'false');
+    });
+
+    if (localStorage.getItem('animationsDisabled') === 'true') {
+      document.documentElement.classList.add('animations-disabled');
+      animationsToggle.textContent = 'Enable animations';
+    }
 
     document.addEventListener('click', (event) => {
       if (!settings.contains(event.target)) {
