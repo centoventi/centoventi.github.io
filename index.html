@@ -11,13 +11,8 @@
       min-height: 100%;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      min-height: 100%;
-    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; }
 
     body {
       position: relative;
@@ -40,12 +35,8 @@
     }
 
     @keyframes background-pan {
-      0% {
-        transform: scale(1.08) translate3d(-1.5%, -1%, 0);
-      }
-      100% {
-        transform: scale(1.12) translate3d(1.5%, 1%, 0);
-      }
+      0% { transform: scale(1.08) translate3d(-1.5%, -1%, 0); }
+      100% { transform: scale(1.12) translate3d(1.5%, 1%, 0); }
     }
 
     header {
@@ -58,20 +49,9 @@
       color: white;
     }
 
-    header h1 {
-      margin: 0;
-      font-size: 1.25rem;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .settings {
-      position: relative;
-    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    .header-actions { display: flex; align-items: center; gap: 1rem; }
+    .settings { position: relative; }
 
     .settings-button {
       display: flex;
@@ -88,19 +68,9 @@
     }
 
     .settings-button:hover,
-    .settings-button:focus-visible {
-      background: rgba(255, 255, 255, 0.15);
-      outline: none;
-    }
-
-    .settings-icon {
-      font-size: 1.1rem;
-      line-height: 1;
-    }
-
-    .settings-label {
-      font-size: 0.95rem;
-    }
+    .settings-button:focus-visible { background: rgba(255, 255, 255, 0.15); outline: none; }
+    .settings-icon { font-size: 1.1rem; line-height: 1; }
+    .settings-label { font-size: 0.95rem; }
 
     .settings-menu {
       position: absolute;
@@ -116,9 +86,7 @@
       color: white;
     }
 
-    .settings.open .settings-menu {
-      display: block;
-    }
+    .settings.open .settings-menu { display: block; }
 
     .settings-menu button {
       width: 100%;
@@ -132,10 +100,7 @@
     }
 
     .settings-menu button:hover,
-    .settings-menu button:focus-visible {
-      background: rgba(255, 255, 255, 0.12);
-      outline: none;
-    }
+    .settings-menu button:focus-visible { background: rgba(255, 255, 255, 0.12); outline: none; }
 
     main {
       max-width: 960px;
@@ -151,15 +116,8 @@
       background: rgba(0, 0, 0, 0.35);
     }
 
-    section {
-      margin-top: 2rem;
-    }
-
-    main hr {
-      margin: 2rem 0;
-      border: 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.65);
-    }
+    section { margin-top: 2rem; }
+    main hr { margin: 2rem 0; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.65); }
 
     .social-links {
       display: flex;
@@ -182,12 +140,7 @@
       text-decoration: none;
     }
 
-    .social-icon {
-      width: 1.25rem;
-      height: 1.25rem;
-      flex: 0 0 auto;
-      fill: currentColor;
-    }
+    .social-icon { width: 1.25rem; height: 1.25rem; flex: 0 0 auto; fill: currentColor; }
 
     .social-link:hover,
     .social-link:focus-visible {
@@ -196,14 +149,10 @@
       outline-offset: 2px;
     }
 
-    .animations-disabled body::before {
-      animation: none;
-    }
+    .animations-disabled body::before { animation: none; }
 
     @media (prefers-reduced-motion: reduce) {
-      body::before {
-        animation: none;
-      }
+      body::before { animation: none; }
     }
   </style>
 </head>
@@ -249,6 +198,14 @@
           <a class="social-link" href="https://discord.gg/j4devFy593" target="_blank" rel="noopener noreferrer">
             <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.73 5.14A18.2 18.2 0 0 0 15.26 3.7a.07.07 0 0 0-.07.03c-.19.34-.4.78-.55 1.13a16.8 16.8 0 0 0-5.28 0c-.15-.36-.36-.79-.56-1.13a.07.07 0 0 0-.07-.03 18.15 18.15 0 0 0-4.47 1.44.06.06 0 0 0-.03.03C1.4 9.32.62 13.36 1.01 17.35a.08.08 0 0 0 .03.05 18.3 18.3 0 0 0 5.48 2.77.07.07 0 0 0 .08-.03c.42-.58.79-1.19 1.11-1.84a.07.07 0 0 0-.04-.1 12 12 0 0 1-1.71-.82.07.07 0 0 1-.01-.11l.34-.27a.07.07 0 0 1 .07-.01c3.59 1.64 7.48 1.64 11.02 0a.07.07 0 0 1 .07.01l.34.27a.07.07 0 0 1-.01.11c-.55.32-1.12.6-1.71.82a.07.07 0 0 0-.04.1c.33.65.7 1.26 1.11 1.84a.07.07 0 0 0 .08.03 18.25 18.25 0 0 0 5.49-2.77.07.07 0 0 0 .03-.05c.47-4.61-.79-8.62-3.31-12.18a.06.06 0 0 0-.03-.03ZM8.1 14.85c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.2 1.97-2.2 1.1 0 1.99.99 1.97 2.2 0 1.21-.87 2.2-1.97 2.2Zm7.8 0c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.2 1.97-2.2 1.1 0 1.99.99 1.97 2.2 0 1.21-.86 2.2-1.97 2.2Z"/></svg>
             <span>Discord</span>
+          </a>
+          <a class="social-link" href="https://www.twitch.tv/centoventi" target="_blank" rel="noopener noreferrer">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 2 1 5v15h5v4l4-4h4l8-8V2H4zm16 9-4 4h-4l-3 3v-3H5V4h15v7zm-3-5v6h-2V6h2zm-5 0v6h-2V6h2z"/></svg>
+            <span>Twitch</span>
+          </a>
+          <a class="social-link" href="https://namemc.com/profile/centoventi" target="_blank" rel="noopener noreferrer">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3h18v18H3z"/><path fill="#79c843" d="M3 3h18v6H3z"/><path fill="#8b5a2b" d="M3 9h6v5H3zm9 0h6v5h-6zM6 14h6v4H6zm9 0h6v4h-6z"/><path fill="#6b4423" d="M3 18h6v3H3zm9 0h6v3h-6zm6-4h3v4h-3z"/></svg>
+            <span>NameMC</span>
           </a>
         </nav>
       </section>
