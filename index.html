@@ -161,6 +161,33 @@
       border-top: 1px solid rgba(255, 255, 255, 0.65);
     }
 
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.5rem;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.45);
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .social-link:hover,
+    .social-link:focus-visible {
+      background: rgba(255, 255, 255, 0.18);
+      outline: 2px solid rgba(255, 255, 255, 0.8);
+      outline-offset: 2px;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       body::before {
         animation: none;
@@ -194,6 +221,17 @@
       <section aria-labelledby="about-heading">
         <h2 id="about-heading">About Me</h2>
         <p>I’m a 16 year old italian boy that likes coding and codes stuff in his free time.</p>
+      </section>
+
+      <hr>
+
+      <section aria-labelledby="socials-heading">
+        <h2 id="socials-heading">Socials</h2>
+        <p>Find me online and keep up with my projects.</p>
+        <nav class="social-links" aria-label="Social links">
+          <a class="social-link" href="https://github.com/centoventi" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="social-link" href="https://discord.com/users/" target="_blank" rel="noopener noreferrer">Discord</a>
+        </nav>
       </section>
     </div>
   </main>
