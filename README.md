@@ -1,7 +1,7 @@
 # centoventi.github.io
-Repository for my github page.
-**Please note that this page is still in a testing phase!**
+A relatively lightweight personal website with a straightforward deployment pipeline.
+- **Please note:** Some features are still in the testing phase and content inside of the website may undergo frequent changes.
 
-**IMPORTANT:** Please report all issues on discord!
+All issues are to be reported on my discord.
 
 Made with love in Italy by @centoventi
